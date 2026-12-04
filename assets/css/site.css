@@ -75,6 +75,7 @@ a{color:inherit}
 .sky{background:linear-gradient(180deg,var(--sky) 0%,var(--dusk) 55%,var(--rose) 100%);color:var(--ink)}
 .band{padding-block:clamp(44px,7vw,92px);text-align:center}
 .band .title{width:min(640px,88%);margin:0 auto 14px}
+.kicker{font-size:clamp(19px,2.2vw,23px);font-weight:600;color:var(--red-deep);margin:0 auto 18px;max-width:28em;text-wrap:balance}
 .tagline{font-style:italic;font-weight:500;font-size:clamp(25px,3vw,34px);line-height:1.25;color:var(--red);margin:0 0 12px}
 .band p.lede{max-width:30em;text-wrap:balance;margin:0 auto 26px;font-size:19px}
 
