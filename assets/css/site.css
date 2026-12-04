@@ -1,0 +1,121 @@
+/*
+VOICE   Warm, plain, a little dusty. A 1970s paperback, not a startup.
+IDEA    The site behaves like the book itself: the cover's dark red,
+        the back cover's sundown sky, a page of cream paper, and the road.
+PICTURE The painted cover, the dolphin necklace, the painted title letters.
+COLOUR  Cover red, painted gold, sundown sky, asphalt with a double yellow line.
+TYPE    EB Garamond, the typeface inside the paperback, and nothing else.
+*/
+
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/eb-garamond-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/eb-garamond-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:500;font-display:swap;src:url(../fonts/eb-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/eb-garamond-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  color-scheme:light;
+  --red:#5F191B; --red-deep:#45110F; --gold:#DBB171; --cream:#F5D294;
+  --on-red:#F1E4CC; --on-red-soft:#D9BFA6;
+  --sky:#83B5D8; --dusk:#C4B0BA; --rose:#EDAF99; --ink:#3A1210;
+  --paper:#F6EEDC; --paper-ink:#2B1A16;
+  --asphalt:#5C585A; --line:#C98A2E;
+  --serif:"EB Garamond",Garamond,"Times New Roman",serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font:19px/1.6 var(--serif);color:var(--on-red);overflow-x:clip;
+  background:var(--red) url(../img/grain.png);}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Header */
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-block:22px}
+.top .logo img{height:30px;width:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 26px;font-size:18px}
+.top nav a{text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}
+.top nav a:hover,.top nav a[aria-current]{border-bottom-color:var(--gold)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 26px;
+  font:600 19px/1.2 var(--serif);text-decoration:none;border-radius:3px;border:0;cursor:pointer}
+.btn.gold{background:var(--gold);color:var(--red-deep);box-shadow:0 2px 0 #9c7a45}
+.btn.gold:hover{background:#E6C189}
+.btn.ghost{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px var(--gold)}
+.btn.ghost:hover{background:rgba(219,177,113,.14)}
+.btn.red{background:var(--red);color:var(--on-red);box-shadow:0 2px 0 var(--red-deep)}
+.btn.red:hover{background:#74211f}
+
+/* Home: hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(20px,4vw,56px) clamp(40px,6vw,80px)}
+.book{position:relative}
+.book img{border-radius:2px 4px 4px 2px;box-shadow:-2px 0 0 rgba(0,0,0,.25) inset,0 30px 50px -18px rgba(20,4,4,.85),0 6px 14px rgba(20,4,4,.5)}
+.pitch{font-style:italic;font-weight:500;font-size:clamp(27px,3.4vw,42px);line-height:1.22;color:var(--on-red);margin:0 0 30px;text-wrap:balance}
+.buy{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.note{font-size:17px;color:var(--on-red-soft);margin:16px 0 0}
+.note a{color:var(--cream)}
+@media (max-width:700px){
+  .hero{grid-template-columns:1fr}
+  .book{max-width:300px;margin:0 auto}
+}
+
+/* Home: blurb, set like the back cover */
+.blurb{padding-block:clamp(36px,6vw,80px) clamp(40px,6vw,72px);border-top:1px solid rgba(219,177,113,.25)}
+.blurb .father{font-style:italic;font-weight:500;font-size:clamp(26px,3.2vw,38px);line-height:1.25;color:var(--gold);text-align:center;margin:0 auto;max-width:22em;text-wrap:balance}
+.necklace{width:100%;max-width:min(780px,100%);margin:clamp(8px,2vw,20px) auto clamp(18px,3vw,34px)}
+.blurb .text{max-width:34em;margin:0 auto}
+.blurb .text p{margin:0 0 1.05em}
+.blurb .close{font-style:italic;font-weight:500;color:var(--gold);font-size:1.12em}
+.blurb .small{font-size:16px;color:var(--on-red-soft);margin-top:2em}
+
+/* Sea Glass band and Sea Glass hero share the sundown sky */
+.sky{background:linear-gradient(180deg,var(--sky) 0%,var(--dusk) 55%,var(--rose) 100%);color:var(--ink)}
+.band{padding-block:clamp(44px,7vw,92px);text-align:center}
+.band .title{width:min(640px,88%);margin:0 auto 14px}
+.tagline{font-style:italic;font-weight:500;font-size:clamp(25px,3vw,34px);line-height:1.25;color:var(--red);margin:0 0 12px}
+.band p.lede{max-width:30em;text-wrap:balance;margin:0 auto 26px;font-size:19px}
+
+/* About */
+.about{padding-block:clamp(44px,6vw,80px)}
+.about .inner{max-width:34em;margin:0 auto}
+.about h2{font-weight:500;font-style:italic;font-size:clamp(26px,3vw,34px);line-height:1.1;color:var(--gold);margin:0 0 16px}
+.about p{margin:0 0 1em}
+.about .mail{color:var(--cream);overflow-wrap:anywhere}
+
+/* Footer: the road from the bottom of the cover */
+.road{position:relative;background:var(--asphalt) url(../img/grain.png);color:#E9E2D6;padding:46px 0 92px;text-align:center;border-top:5px solid #D9D3C6;box-shadow:0 -8px 0 #8F877C}
+.road .logo{height:36px;width:auto;margin:0 auto 14px}
+.road small{display:block;font-size:15px;line-height:1.5;color:#DCD5C8}
+.road::after{content:"";position:absolute;left:0;right:0;bottom:30px;height:22px;
+  background:linear-gradient(var(--line) 0 8px,transparent 8px 14px,var(--line) 14px 22px)}
+
+/* Sea Glass page */
+.signup{max-width:440px;margin:0 auto;text-align:left}
+.signup label{display:block;font-size:17px;margin:0 0 6px;color:var(--ink)}
+.signup .opt{color:#6a3a34}
+.signup input{width:100%;min-height:50px;padding:10px 14px;margin:0 0 16px;font:19px var(--serif);color:var(--paper-ink);
+  background:#FFF9EE;border:1px solid #9b5d55;border-radius:3px}
+.signup input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.signup .btn{width:100%}
+.signup .fine{font-size:16px;line-height:1.45;color:#5a2a25;margin:12px 0 0;text-align:center}
+.status{min-height:1.4em;margin:12px 0 0;font-size:17px;text-align:center;color:var(--red)}
+
+.excerpt{padding-block:clamp(40px,6vw,80px)}
+.page{position:relative;max-width:36em;margin:0 auto;background:var(--paper);color:var(--paper-ink);
+  padding:clamp(28px,5vw,56px) clamp(22px,5vw,60px) clamp(36px,5vw,60px);border-radius:2px;
+  box-shadow:0 26px 50px -20px rgba(20,4,4,.8),0 4px 12px rgba(20,4,4,.35);font-size:19px;line-height:1.55}
+.page .head{font-style:italic;font-size:16px;text-align:center;color:#7b5a4c;margin:0 0 26px}
+.page p{margin:0;text-indent:1.4em;hyphens:manual}
+.page p.first{text-indent:0}
+.page .more{position:relative;margin-top:-4.6em;padding-top:4.6em;text-align:center;
+  background:linear-gradient(rgba(246,238,220,0),var(--paper) 78%)}
+.page .more a{display:inline-block;margin-top:.7em;font-weight:600;color:var(--red);text-indent:0}
+
+/* Thanks and 404 */
+.plain{padding-block:clamp(56px,9vw,120px);text-align:center}
+.plain h1{font-weight:500;font-style:italic;font-size:clamp(32px,4vw,46px);line-height:1.1;margin:0 0 18px;color:var(--red);text-wrap:balance}
+.plain p{max-width:30em;margin:0 auto 16px}
+.on-red.plain h1{color:var(--gold)}
