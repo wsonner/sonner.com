@@ -45,7 +45,7 @@ GitHub keeps its current list of addresses in its help pages under "Managing a c
 3. In the form's settings, turn on the **incentive email**, choose **Download**, and upload the Sea Glass file.
 4. Set the form to send people to `https://sonner.com/sea-glass/thanks/` after they sign up.
 5. Find the form's number in the address bar while you edit it. In `app.kit.com/forms/designers/123456/edit` the number is `123456`.
-6. In `sea-glass/index.html`, replace `KIT_FORM_ID` with that number. That's the only change the site needs.
+6. In `sea-glass/index.html`, put that number in the form's `action` address. The site is connected to the Sea Glass form, number `10285537`.
 
 Kit will also ask for two things before it sends email:
 
