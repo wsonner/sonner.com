@@ -6,7 +6,7 @@ The author site for W.M. Sonner and *Phantom Snakes*. Plain HTML and CSS with no
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: the cover, the pitch, the blurb, Sea Glass and About the Author |
+| `index.html` | Home page: the cover, the pitch, the blurb, Sea Glass, Gold Point (coming next) and About the Author |
 | `sea-glass/index.html` | The Sea Glass sign-up page. The QR codes point here: `https://sonner.com/sea-glass/` |
 | `sea-glass/thanks/index.html` | Where Kit sends people after they sign up |
 | `404.html` | The page GitHub shows for a bad address |
