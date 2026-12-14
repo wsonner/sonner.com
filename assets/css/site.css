@@ -62,6 +62,9 @@ a{color:inherit}
   .book{max-width:300px;margin:0 auto}
 }
 
+/* Home: series label over the pitch */
+.series-label{font-style:italic;font-weight:500;font-size:clamp(18px,1.8vw,21px);color:var(--on-red-soft);margin:0 0 12px}
+
 /* Home: Gold Point, coming next */
 .next{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:clamp(26px,4vw,60px);align-items:center;max-width:980px;padding-block:clamp(48px,7vw,96px) clamp(20px,3vw,40px)}
 .next .book img{max-width:340px;margin-left:auto}
