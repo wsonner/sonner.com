@@ -57,12 +57,9 @@ a{color:inherit}
 .buy{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
 .note{font-size:17px;color:var(--on-red-soft);margin:16px 0 0}
 .note a{color:var(--cream)}
-/* Menu: shorter labels on phones so it stays on one line */
-.top nav .sm{display:none}
+/* Menu: a little tighter on phones so it stays on one line */
 @media (max-width:700px){
   .top nav{column-gap:20px}
-  .top nav .lg{display:none}
-  .top nav .sm{display:inline}
 }
 @media (max-width:700px){
   .hero{grid-template-columns:1fr}
